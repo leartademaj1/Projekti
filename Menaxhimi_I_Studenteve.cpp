@@ -32,7 +32,7 @@ void shtoStudent(string emrat[], int notat[], int &n){
     cout<<"Studenti u shtua.\n";
 }
 
-void shfaqStudentet(string emrat[], int notat, int n){
+void shfaqStudentet(string emrat[], int notat[], int n){
     if (n==0){
         cout<<"Nuk ka student\n";
         return;
@@ -41,6 +41,7 @@ void shfaqStudentet(string emrat[], int notat, int n){
         cout<<i+1<<". "<< emrat[i]<<" - "<<notat[i]<<endl;
     }
 }
+
 
 void shfaqMenune(){
     cout<<"\n---Menaxhimi i studenteve ---\n";
@@ -58,11 +59,11 @@ int main(){
     string emrat[Max];
     int notat[Max];
     int n = 0;
-    int zgjdhja;
+    int zgjedhja;
 
     do{
         shfaqMenune();
-        if(!(cin>>zgjdhja)){
+        if(!(cin>>zgjedhja)){
             break;
         }
 
@@ -86,7 +87,7 @@ int main(){
         default:
         cout<<"Zgjedhje e gabuar!\n";
     }
-}while(zgjdhja != DIL);
+}while(zgjedhja != DIL);
 
 
     return 0;
