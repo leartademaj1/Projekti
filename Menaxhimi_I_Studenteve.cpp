@@ -86,7 +86,7 @@ int main(){
         default:
         cout<<"Zgjedhje e gabuar!\n";
     }
-  }while(zgjdhja != DIL);
+}while(zgjdhja != DIL);
 
 
     return 0;
