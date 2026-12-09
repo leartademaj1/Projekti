@@ -41,12 +41,24 @@ void shfaqStudentet(string emrat[], int notat[], int n){
         cout<<i+1<<". "<< emrat[i]<<" - "<<notat[i]<<endl;
     }
 }
+void llogaritMesataren(int notat[], int n) {
+    if (n == 0) {
+        cout << "Nuk ka studente.\n";
+        return;
+    }
+    int shuma = 0;
+    for (int i = 0; i < n; i++) {
+        shuma += notat[i];
+    }
+    cout << "Mesatarja: " << (double)shuma / n << "\n";
+}
 
 
 void shfaqMenune(){
     cout<<"\n---Menaxhimi i studenteve ---\n";
     cout<<"1. Shto Student\n";
     cout<<"2. Shfaq Studentet\n";
+    cout<<"3. Llogarit mesataren\n";
 
 
 
@@ -74,7 +86,9 @@ int main(){
         case SHFAQ:
         shfaqStudentet(emrat, notat, n);
         break;
-
+        case MESATARJA:
+        llogaritMesataren(notat, n);
+        break;
 
 
 
