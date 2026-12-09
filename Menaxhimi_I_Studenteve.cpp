@@ -32,9 +32,61 @@ void shtoStudent(string emrat[], int notat[], int &n){
     cout<<"Studenti u shtua.\n";
 }
 
+void shfaqStudentet(string emrat[], int notat, int n){
+    if (n==0){
+        cout<<"Nuk ka student\n";
+        return;
+    }
+    for(int i=0;i<n;i++){
+        cout<<i+1<<". "<< emrat[i]<<" - "<<notat[i]<<endl;
+    }
+}
+
+void shfaqMenune(){
+    cout<<"\n---Menaxhimi i studenteve ---\n";
+    cout<<"1. Shto Student\n";
+    cout<<"2. Shfaq Studentet\n";
+
+
+
+
+    cout<<"0. DIl\n";
+    cout<<"Zgjedhja: ";
+}
+
 int main(){
+    string emrat[Max];
+    int notat[Max];
+    int n = 0;
+    int zgjdhja;
+
+    do{
+        shfaqMenune();
+        if(!(cin>>zgjdhja)){
+            break;
+        }
+
+    switch (zgjedhja){
+        case SHTO:
+        shtoStudent(emrat, notat, n);
+        break;
+        case SHFAQ:
+        shfaqStudentet(emrat, notat, n);
+        break;
 
 
+
+
+
+
+
+        case DIL:
+        cout<<"Mirupafshim!\n";
+        break;
+        default:
+        cout<<"Zgjedhje e gabuar!\n";
+    }
+  }while(zgjdhja != DIL);
 
 
     return 0;
