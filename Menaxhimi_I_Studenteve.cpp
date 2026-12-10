@@ -10,7 +10,7 @@ enum Opsioni {
     SHFAQ =2,
     MESATARJA =3,
     MAKSIMALE =4,
-    KEKRO=5,
+    KERKO=5,
     NDRYSHO=6
 };
 
@@ -53,15 +53,22 @@ void llogaritMesataren(int notat[], int n) {
     cout << "Mesatarja: " << (double)shuma / n << "\n";
 }
 
+// === FUNKSIONI 2 ===
+
+// === FUNKSIONI 3 ===
+
+// === FUNKSIONI 4 ===
 
 void shfaqMenune(){
     cout<<"\n---Menaxhimi i studenteve ---\n";
     cout<<"1. Shto Student\n";
     cout<<"2. Shfaq Studentet\n";
     cout<<"3. Llogarit mesataren\n";
+    // === OPSIONI 2 ===
 
+    // === OPSIONI 3 ===
 
-
+    // === OPSIONI 4 ===
 
     cout<<"0. DIl\n";
     cout<<"Zgjedhja: ";
@@ -89,11 +96,11 @@ int main(){
         case MESATARJA:
         llogaritMesataren(notat, n);
         break;
+        // === RASTI 2 ===
 
+        // === RASTI 3 ===
 
-
-
-
+        // === RASTI 4 ===
 
         case DIL:
         cout<<"Mirupafshim!\n";
@@ -106,6 +113,3 @@ int main(){
 
     return 0;
 }
-
-
-
