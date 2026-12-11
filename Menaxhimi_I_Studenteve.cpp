@@ -82,7 +82,27 @@ void kerkoStudentin(string emrat[], int notat[], int n) {
     cout << "Studenti nuk u gjet.\n";
 }
 
-// === FUNKSIONI 4 ===
+void ndryshoNoten(string emrat[], int notat[], int n) {
+    string emri;
+    cout << "Emri i studentit: ";
+    cin >> emri;
+    for (int i = 0; i < n; i++) {
+        if (emrat[i] == emri) {
+            int nota;
+            cout << "Nota e re (5-10): ";
+            if (!(cin >> nota) || nota < 5 || nota > 10) {
+                cout << "Note e pavlefshme!\n";
+                cin.clear();
+                cin.ignore(1000, '\n');
+                return;
+            }
+            notat[i] = nota;
+            cout << "Nota u ndryshua.\n";
+            return;
+        }
+    }
+    cout << "Studenti nuk u gjet.\n";
+}
 
 void shfaqMenune(){
     cout<<"\n---Menaxhimi i studenteve ---\n";
@@ -90,11 +110,8 @@ void shfaqMenune(){
     cout<<"2. Shfaq Studentet\n";
     cout<<"3. Llogarit mesataren\n";
     // === OPSIONI 2 ===
-
     cout << "5. Kerko student\n";
-
-    // === OPSIONI 4 ===
-
+    cout << "6. Ndrysho noten\n";
     cout<<"0. DIl\n";
     cout<<"Zgjedhja: ";
 }
@@ -126,9 +143,9 @@ int main(){
         case KERKO:
         kerkoStudentin(emrat, notat, n);
         break;
-
-        // === RASTI 4 ===
-
+        case NDRYSHO:
+        ndryshoNoten(emrat, notat, n);
+        break;
         case DIL:
         cout<<"Mirupafshim!\n";
         break;
