@@ -66,7 +66,6 @@ void gjejNotenMaksimale(string emrat[], int notat[], int n) {
     cout << "Nota me e larte: " << emrat[maks] << " - " << notat[maks] << "\n";
 }
 
-//   === FUNKSIONI 2 ===
 
 
 void kerkoStudentin(string emrat[], int notat[], int n) {
@@ -89,7 +88,8 @@ void shfaqMenune(){
     cout<<"1. Shto Student\n";
     cout<<"2. Shfaq Studentet\n";
     cout<<"3. Llogarit mesataren\n";
-    // === OPSIONI 2 ===
+
+        cout << "4. Nota me e larte\n";
 
     cout << "5. Kerko student\n";
 
@@ -121,7 +121,11 @@ int main(){
         case MESATARJA:
         llogaritMesataren(notat, n);
         break;
-        // === RASTI 2 ===
+      
+                    case MAKSIMALE:
+                gjejNotenMaksimale(emrat, notat, n);
+                break;
+
 
         case KERKO:
         kerkoStudentin(emrat, notat, n);
