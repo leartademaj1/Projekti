@@ -55,7 +55,18 @@ void llogaritMesataren(int notat[], int n) {
 
 // === FUNKSIONI 2 ===
 
-// === FUNKSIONI 3 ===
+void kerkoStudentin(string emrat[], int notat[], int n) {
+    string emri;
+    cout << "Emri qe kerkoni: ";
+    cin >> emri;
+    for (int i = 0; i < n; i++) {
+        if (emrat[i] == emri) {
+            cout << "U gjet: " << emrat[i] << " - " << notat[i] << "\n";
+            return;
+        }
+    }
+    cout << "Studenti nuk u gjet.\n";
+}
 
 // === FUNKSIONI 4 ===
 
@@ -66,7 +77,7 @@ void shfaqMenune(){
     cout<<"3. Llogarit mesataren\n";
     // === OPSIONI 2 ===
 
-    // === OPSIONI 3 ===
+    cout << "5. Kerko student\n";
 
     // === OPSIONI 4 ===
 
@@ -98,7 +109,9 @@ int main(){
         break;
         // === RASTI 2 ===
 
-        // === RASTI 3 ===
+        case KERKO:
+        kerkoStudentin(emrat, notat, n);
+        break;
 
         // === RASTI 4 ===
 
