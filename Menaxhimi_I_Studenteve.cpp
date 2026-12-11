@@ -52,8 +52,22 @@ void llogaritMesataren(int notat[], int n) {
     }
     cout << "Mesatarja: " << (double)shuma / n << "\n";
 }
+void gjejNotenMaksimale(string emrat[], int notat[], int n) {
+    if (n == 0) {
+        cout << "Nuk ka studente.\n";
+        return;
+    }
+    int maks = 0;
+    for (int i = 1; i < n; i++) {
+        if (notat[i] > notat[maks]) {
+            maks = i;
+        }
+    }
+    cout << "Nota me e larte: " << emrat[maks] << " - " << notat[maks] << "\n";
+}
 
-// === FUNKSIONI 2 ===
+//   === FUNKSIONI 2 ===
+
 
 void kerkoStudentin(string emrat[], int notat[], int n) {
     string emri;
